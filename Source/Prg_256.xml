@@ -14,7 +14,7 @@
     <Programs>
       <Task MainProgram="N">
         <Header Description="CKDP0090CartonCaseScanning" ISN_2="1" LastIsn="63" id="256">
-          <LastModified _date="739901" _time="53646" date="12/10/2026" time="14:54:06"/>
+          <LastModified _date="739959" _time="43574" date="09/12/2026" time="12:06:14"/>
           <Comment val="13 and 18 digit validation&#xD;&#xA;6th digit - validation"/>
           <Public val="Prg_54_RIA_C_MultiTaskInSub"/>
           <ExecutionRight comp="-1"/>
@@ -7582,7 +7582,6 @@
                     <PublicObject comp="-1" obj="1"/>
                   </Event>
                   <Wait val="89"/>
-                  <Disabled val="1"/>
                   <Condition Exp="270"/>
                   <Modifier val="B"/>
                   <Direction val="C"/>
