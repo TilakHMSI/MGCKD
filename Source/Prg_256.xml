@@ -14,7 +14,7 @@
     <Programs>
       <Task MainProgram="N">
         <Header Description="CKDP0090CartonCaseScanning" ISN_2="1" LastIsn="63" id="256">
-          <LastModified _date="739959" _time="43574" date="09/12/2026" time="12:06:14"/>
+          <LastModified _date="739960" _time="63045" date="10/12/2026" time="17:30:45"/>
           <Comment val="13 and 18 digit validation&#xD;&#xA;6th digit - validation"/>
           <Public val="Prg_54_RIA_C_MultiTaskInSub"/>
           <ExecutionRight comp="-1"/>
@@ -6693,14 +6693,8 @@
             <ExecuteOn_ val="O"/>
             <LogicLines>
               <LogicLine>
-                <Remark FlowIsn="18605">
-                  <Type val="2"/>
-                  <Text val=" "/>
-                </Remark>
-              </LogicLine>
-              <LogicLine>
                 <BLOCK EndBlock="1281" EndBlockSegment="1280" FlowIsn="1279" Type="I">
-                  <Condition Exp="273"/>
+                  <Condition Exp="288"/>
                   <Modifier val="B"/>
                   <Direction val="C"/>
                 </BLOCK>
@@ -10588,6 +10582,10 @@
           </Expression>
           <Expression id="273">
             <ExpSyntax val="{0,149}=0 OR LastClicked()='btnexit'"/>
+            <ExpAttribute val="B"/>
+          </Expression>
+          <Expression id="288">
+            <ExpSyntax val="{0,124}='' OR LastClicked()='btnexit'"/>
             <ExpAttribute val="B"/>
           </Expression>
           <Expression id="272">
