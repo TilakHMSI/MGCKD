@@ -14,7 +14,7 @@
     <Programs>
       <Task MainProgram="N">
         <Header Description="CKDPM010LotMaster" ISN_2="2" LastIsn="19" id="299">
-          <LastModified _date="739793" _time="38029" date="26/06/2026" time="10:33:49"/>
+          <LastModified _date="739965" _time="60561" date="15/12/2026" time="16:49:21"/>
           <Public val="Prg_36_RIA_C"/>
           <ExecutionRight comp="-1"/>
           <Resident val="N"/>
@@ -534,7 +534,7 @@
         </Expressions>
         <Task MainProgram="N">
           <Header Description="LotMasterList" ISN_2="14" LastIsn="19" id="299">
-            <LastModified _date="739792" _time="40649" date="25/06/2026" time="11:17:29"/>
+            <LastModified _date="739965" _time="60561" date="15/12/2026" time="16:49:21"/>
             <ExecutionRight comp="-1"/>
             <Resident val="N"/>
             <SQL val="N"/>
@@ -553,7 +553,7 @@
           <Resource>
             <DB id="1">
               <DataObject comp="-1" obj="6"/>
-              <Access val="R"/>
+              <Access val="W"/>
               <Share val="W"/>
               <Open val="N"/>
               <Cache val="N"/>
@@ -611,7 +611,7 @@
             <EndTaskCondition val="N"/>
             <SkipLockedRecords val="N"/>
             <EvaluateEndCondition val="B"/>
-            <InitialMode val="E"/>
+            <InitialMode val="M"/>
             <Locate Direction="A"/>
             <Range Direction="A"/>
             <VarRange/>
@@ -632,9 +632,9 @@
             <SIDE_WIN>
               <AllowOptions val="Y"/>
               <AllowQuery val="Y"/>
-              <AllowModify val="N"/>
+              <AllowModify val="Y"/>
               <AllowCreate val="N"/>
-              <AllowDelete val="N"/>
+              <AllowDelete val="Y"/>
               <AllowLocate val="Y"/>
               <AllowRange val="Y"/>
               <AllowIndexChange val="Y"/>
