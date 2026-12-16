@@ -14,7 +14,7 @@
     <Programs>
       <Task MainProgram="N">
         <Header Description="CKDP0130PackingMasterError" ISN_2="1" LastIsn="4" id="202">
-          <LastModified _date="739889" _time="46259" date="30/09/2026" time="12:50:59"/>
+          <LastModified _date="739966" _time="70927" date="16/12/2026" time="19:42:07"/>
           <Public val="Prg_61_RIA_C"/>
           <ExecutionRight comp="-1"/>
           <Resident val="N"/>
@@ -1231,7 +1231,7 @@
             <ExpAttribute val="B"/>
           </Expression>
           <Expression id="20">
-            <ExpSyntax val="'No Mismatch in Packing Master &amp; BOM'"/>
+            <ExpSyntax val="'Lot Code : '&amp;Trim({0,7}) &amp;'    Effective Date : '&amp;DStr({0,18},'DD/MM/YYYY')&amp;ASCIIChr(13)&amp;&#xD;&#xA;'No Mismatch in Packing Master &amp; BOM'"/>
             <ExpAttribute val="A"/>
           </Expression>
           <Expression id="21">
