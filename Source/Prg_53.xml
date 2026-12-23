@@ -14,16 +14,15 @@
     <Programs>
       <Task MainProgram="N">
         <Header Description="CKDP0081 Case Part List" ISN_2="1" LastIsn="10" id="53">
-          <LastModified _date="739756" _time="51436" date="20/05/2026" time="14:17:16"/>
-          <Public val="Corrupt"/>
+          <LastModified _date="739973" _time="38095" date="23/12/2026" time="10:34:55"/>
+          <Public val="Corrupt1"/>
           <ExecutionRight comp="-1"/>
           <Resident val="N"/>
           <SQL val="N"/>
           <ReturnValue>
             <ReturnValueAttr/>
-            <TSK_PARAMS val="2"/>
+            <TSK_PARAMS val="1"/>
             <ParametersAttributes>
-              <Attr MgAttr="A"/>
               <Attr MgAttr="A"/>
             </ParametersAttributes>
           </ReturnValue>
@@ -120,24 +119,6 @@
             <Vis2LogTranslation val="N"/>
             <FlipLines val="N"/>
           </IO>
-          <IO id="2">
-            <Description val="Case Header -Txt"/>
-            <IOExpression val="27"/>
-            <OpenPrintDialog val="N"/>
-            <PaperSize val="68"/>
-            <Format val="L"/>
-            <Media val="S"/>
-            <Access val="W"/>
-            <Orientation val="P"/>
-            <PrintPreview val="N"/>
-            <PDF val="N"/>
-            <PrintingAllowed val="Y"/>
-            <ContentCopyingAllowed val="Y"/>
-            <ChangesAllowed val="Y"/>
-            <PageLayoutAllowed val="Y"/>
-            <Vis2LogTranslation val="N"/>
-            <FlipLines val="N"/>
-          </IO>
           <IO id="3">
             <Description val="CENG TXT"/>
             <IOExpression val="1"/>
@@ -157,15 +138,6 @@
             <FlipLines val="N"/>
           </IO>
           <Columns>
-            <Column id="3" name="pFilePath1">
-              <PropertyList model="FIELD">
-                <Model attr_obj="FIELD_ALPHA" id="1"/>
-                <Picture id="157" valUnicode="1000"/>
-                <StoredAs id="173" val="1"/>
-                <Size id="174" val="1000"/>
-                <_Flip id="194"/>
-              </PropertyList>
-            </Column>
             <Column id="4" name="pFilePath2">
               <PropertyList model="FIELD">
                 <Model attr_obj="FIELD_ALPHA" id="1"/>
@@ -268,18 +240,6 @@
                   <Modifier val="B"/>
                   <Direction val="C"/>
                 </DATAVIEW_SRC>
-              </LogicLine>
-              <LogicLine>
-                <Select FieldID="43" FlowIsn="70" id="43">
-                  <Column val="3"/>
-                  <Type val="V"/>
-                  <ExposedToRoute val="N"/>
-                  <IsParameter val="Y"/>
-                  <DIFF_UPDATE val="T"/>
-                  <Condition val="Y"/>
-                  <Modifier val="S"/>
-                  <Direction val="C"/>
-                </Select>
               </LogicLine>
               <LogicLine>
                 <Select FieldID="44" FlowIsn="71" id="44">
@@ -390,7 +350,7 @@
                 </Remark>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FlowIsn="10" Mode="R" SortType="15" VIEW="9" VIEWS="4">
+                <LNK Direction="A" EVL_CND="R" FlowIsn="10" Mode="R" SortType="15" VIEW="8" VIEWS="4">
                   <DB comp="-1" obj="2"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -453,7 +413,7 @@
                 </Remark>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FlowIsn="17" Key="1" Mode="R" SortType="20" VIEW="13" VIEWS="2">
+                <LNK Direction="A" EVL_CND="R" FlowIsn="17" Key="1" Mode="R" SortType="20" VIEW="12" VIEWS="2">
                   <DB comp="-1" obj="31"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -496,7 +456,7 @@
                 </Remark>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FlowIsn="22" Key="1" Mode="R" SortType="26" VIEW="15" VIEWS="3">
+                <LNK Direction="A" EVL_CND="R" FlowIsn="22" Key="1" Mode="R" SortType="26" VIEW="14" VIEWS="3">
                   <DB comp="-1" obj="30"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -549,7 +509,7 @@
                 </Remark>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FlowIsn="28" Key="1" Mode="R" SortType="35" VIEW="18" VIEWS="6">
+                <LNK Direction="A" EVL_CND="R" FlowIsn="28" Key="1" Mode="R" SortType="35" VIEW="17" VIEWS="6">
                   <DB comp="-1" obj="9"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -650,7 +610,7 @@
                 </Remark>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FlowIsn="37" Key="1" Mode="R" SortType="46" VIEW="24" VIEWS="8">
+                <LNK Direction="A" EVL_CND="R" FlowIsn="37" Key="1" Mode="R" SortType="46" VIEW="23" VIEWS="8">
                   <DB comp="-1" obj="28"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -765,7 +725,7 @@
                 </Remark>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FlowIsn="48" Key="1" Mode="R" SortType="54" VIEW="32" VIEWS="5">
+                <LNK Direction="A" EVL_CND="R" FlowIsn="48" Key="1" Mode="R" SortType="54" VIEW="31" VIEWS="5">
                   <DB comp="-1" obj="11"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -838,7 +798,7 @@
                 <END_LINK FlowIsn="54"/>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FieldID="39" FlowIsn="55" Key="1" Mode="R" SortType="60" VIEW="37" VIEWS="4">
+                <LNK Direction="A" EVL_CND="R" FieldID="39" FlowIsn="55" Key="1" Mode="R" SortType="60" VIEW="36" VIEWS="4">
                   <DB comp="-1" obj="36"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -914,7 +874,7 @@
                 </Select>
               </LogicLine>
               <LogicLine>
-                <LNK Direction="A" EVL_CND="R" FlowIsn="62" Key="1" Mode="R" SortType="65" VIEW="42" VIEWS="2">
+                <LNK Direction="A" EVL_CND="R" FlowIsn="62" Key="1" Mode="R" SortType="65" VIEW="41" VIEWS="2">
                   <DB comp="-1" obj="36"/>
                   <Condition val="Y"/>
                 </LNK>
@@ -2541,10 +2501,6 @@
             <ExpSyntax val="Trim({0,44})"/>
             <ExpAttribute val="A"/>
           </Expression>
-          <Expression id="27">
-            <ExpSyntax val="Trim({0,43})"/>
-            <ExpAttribute val="A"/>
-          </Expression>
         </Expressions>
         <VarRangeInfo Mode="F" VarRangeVeeIsn="1" id="1"/>
         <VarRangeInfo Mode="T" VarRangeVeeIsn="1" id="2"/>
@@ -2683,7 +2639,7 @@
         </Task>
         <Task MainProgram="N">
           <Header Description="Create Work" ISN_2="3" LastIsn="10" id="53">
-            <LastModified _date="739756" _time="51276" date="20/05/2026" time="14:14:36"/>
+            <LastModified _date="739973" _time="38085" date="23/12/2026" time="10:34:45"/>
             <ExecutionRight comp="-1"/>
             <Resident val="N"/>
             <SQL val="N"/>
@@ -5028,7 +4984,7 @@
           </Task>
           <Task MainProgram="N">
             <Header Description="Parts List" ISN_2="6" LastIsn="10" id="53">
-              <LastModified _date="739477" _time="78450" date="14/08/2025" time="21:47:30"/>
+              <LastModified _date="739973" _time="38067" date="23/12/2026" time="10:34:27"/>
               <ExecutionRight comp="-1"/>
               <Resident val="N"/>
               <SQL val="N"/>
@@ -5319,22 +5275,6 @@
                       <Direction val="C"/>
                     </FormIO>
                   </LogicLine>
-                  <LogicLine>
-                    <FormIO FlowIsn="16">
-                      <OperationType val="O"/>
-                      <Page val="A"/>
-                      <IODeviceInfo>
-                        <IoDeviceParent val="1"/>
-                        <IoDeviceIndex val="2"/>
-                      </IODeviceInfo>
-                      <FormEntryInfo>
-                        <FormEntryIndex val="5"/>
-                      </FormEntryInfo>
-                      <Condition val="Y"/>
-                      <Modifier val="B"/>
-                      <Direction val="C"/>
-                    </FormIO>
-                  </LogicLine>
                 </LogicLines>
               </LogicUnit>
               <LogicUnit id="5" propagate="78">
@@ -5375,38 +5315,6 @@
                       </IODeviceInfo>
                       <FormEntryInfo>
                         <FormEntryIndex val="2"/>
-                      </FormEntryInfo>
-                      <Condition val="Y"/>
-                      <Modifier val="B"/>
-                      <Direction val="C"/>
-                    </FormIO>
-                  </LogicLine>
-                  <LogicLine>
-                    <FormIO FlowIsn="19">
-                      <OperationType val="O"/>
-                      <Page val="T"/>
-                      <IODeviceInfo>
-                        <IoDeviceParent val="1"/>
-                        <IoDeviceIndex val="2"/>
-                      </IODeviceInfo>
-                      <FormEntryInfo>
-                        <FormEntryIndex val="4"/>
-                      </FormEntryInfo>
-                      <Condition Exp="5"/>
-                      <Modifier val="B"/>
-                      <Direction val="C"/>
-                    </FormIO>
-                  </LogicLine>
-                  <LogicLine>
-                    <FormIO FlowIsn="20">
-                      <OperationType val="O"/>
-                      <Page val="A"/>
-                      <IODeviceInfo>
-                        <IoDeviceParent val="1"/>
-                        <IoDeviceIndex val="2"/>
-                      </IODeviceInfo>
-                      <FormEntryInfo>
-                        <FormEntryIndex val="3"/>
                       </FormEntryInfo>
                       <Condition val="Y"/>
                       <Modifier val="B"/>
@@ -6015,7 +5923,7 @@
           </Task>
           <Task MainProgram="N">
             <Header Description="Engine List" ISN_2="7" LastIsn="10" id="53">
-              <LastModified _date="739477" _time="78956" date="14/08/2025" time="21:55:56"/>
+              <LastModified _date="739973" _time="38076" date="23/12/2026" time="10:34:36"/>
               <ExecutionRight comp="-1"/>
               <Resident val="N"/>
               <SQL val="N"/>
@@ -6270,38 +6178,6 @@
                       </IODeviceInfo>
                       <FormEntryInfo>
                         <FormEntryIndex val="2"/>
-                      </FormEntryInfo>
-                      <Condition val="Y"/>
-                      <Modifier val="B"/>
-                      <Direction val="C"/>
-                    </FormIO>
-                  </LogicLine>
-                  <LogicLine>
-                    <FormIO FlowIsn="14">
-                      <OperationType val="O"/>
-                      <Page val="T"/>
-                      <IODeviceInfo>
-                        <IoDeviceParent val="1"/>
-                        <IoDeviceIndex val="2"/>
-                      </IODeviceInfo>
-                      <FormEntryInfo>
-                        <FormEntryIndex val="3"/>
-                      </FormEntryInfo>
-                      <Condition Exp="10"/>
-                      <Modifier val="B"/>
-                      <Direction val="C"/>
-                    </FormIO>
-                  </LogicLine>
-                  <LogicLine>
-                    <FormIO FlowIsn="15">
-                      <OperationType val="O"/>
-                      <Page val="A"/>
-                      <IODeviceInfo>
-                        <IoDeviceParent val="1"/>
-                        <IoDeviceIndex val="2"/>
-                      </IODeviceInfo>
-                      <FormEntryInfo>
-                        <FormEntryIndex val="4"/>
                       </FormEntryInfo>
                       <Condition val="Y"/>
                       <Modifier val="B"/>
@@ -7385,7 +7261,7 @@
           </Task>
           <Task MainProgram="N">
             <Header Description="Frame List" ISN_2="9" LastIsn="10" id="53">
-              <LastModified _date="736381" _time="49464" date="21/02/2017" time="13:44:24"/>
+              <LastModified _date="739973" _time="38085" date="23/12/2026" time="10:34:45"/>
               <ExecutionRight comp="-1"/>
               <Resident val="N"/>
               <SQL val="N"/>
@@ -7691,38 +7567,6 @@
                       </IODeviceInfo>
                       <FormEntryInfo>
                         <FormEntryIndex val="2"/>
-                      </FormEntryInfo>
-                      <Condition val="Y"/>
-                      <Modifier val="B"/>
-                      <Direction val="C"/>
-                    </FormIO>
-                  </LogicLine>
-                  <LogicLine>
-                    <FormIO FlowIsn="16">
-                      <OperationType val="O"/>
-                      <Page val="T"/>
-                      <IODeviceInfo>
-                        <IoDeviceParent val="1"/>
-                        <IoDeviceIndex val="2"/>
-                      </IODeviceInfo>
-                      <FormEntryInfo>
-                        <FormEntryIndex val="3"/>
-                      </FormEntryInfo>
-                      <Condition Exp="10"/>
-                      <Modifier val="B"/>
-                      <Direction val="C"/>
-                    </FormIO>
-                  </LogicLine>
-                  <LogicLine>
-                    <FormIO FlowIsn="17">
-                      <OperationType val="O"/>
-                      <Page val="A"/>
-                      <IODeviceInfo>
-                        <IoDeviceParent val="1"/>
-                        <IoDeviceIndex val="2"/>
-                      </IODeviceInfo>
-                      <FormEntryInfo>
-                        <FormEntryIndex val="4"/>
                       </FormEntryInfo>
                       <Condition val="Y"/>
                       <Modifier val="B"/>
